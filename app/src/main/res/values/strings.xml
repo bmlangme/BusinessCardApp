@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="my_name">Brendon Langmesser</string>
+    <string name="my_email">bmlangme@svsu.edu</string>
+    <string name="my_title">SVSU Student</string>
+    <string name="my_phone">+1 (888) 999 8989</string>
+    <string name="my_social">\@blang112</string>
+</resources>
